@@ -1,0 +1,40 @@
+:root{
+  --primary:#3a86ff;
+  --bg:#f4f6f8;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background:var(--bg);
+}
+.container{
+  max-width:900px;
+  margin:20px auto 80px;
+  padding:0 16px;
+  text-align:center;
+}
+header{
+  background:var(--primary);
+  color:#fff;
+  padding:16px 0;
+  border-radius:8px;
+  margin-bottom:16px;
+}
+.card{
+  background:#fff;
+  border-radius:12px;
+  padding:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  margin:16px 0;
+  text-align:left;
+}
+.loading{padding:40px}
+footer{
+  margin-top:20px;
+  color:#666;
+}
+@media(min-width:700px){
+  main{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+  .card{width:100%}
+}
